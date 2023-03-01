@@ -7,8 +7,15 @@ Refer to `[this](https://github.com/PTYB/SlayerIssueTracker/wiki/Gear-setup#gear
 
 Gear setups are largely the same as above, although only the differences are tracked. For example 
 
-* Base has the following specified
-* * 
+* Base the following specified
+ * Adamant scimitar
+ * Adamant defender
+* Task has the following specified
+ * Rune defender
+* Base changes to Rune scimitar
+* Task becomes
+ * Adamant scimitar
+ * Rune defender
 
 # Suggested changes
 
