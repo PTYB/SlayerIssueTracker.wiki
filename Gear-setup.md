@@ -14,6 +14,6 @@ Each task is pre-configured based on on each of these four setups in which you c
 
 There is a red border surrounding the currently selected slot, this will let you know which you are currently focused on. After selecting the slot you can search and select items you wish to add or press the "Remove" button to surprisingly remove it.
 
-# Adding/Removing/Editing Equipment
+# Adding/Removing/Editing Inventory
 
 Simply search and enter the amount you wish to have specified. If you wish to edit a previously specified item search for that item and then enter the new desired amount.
