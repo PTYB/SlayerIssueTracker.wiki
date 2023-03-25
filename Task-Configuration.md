@@ -20,7 +20,7 @@ Tasks all inherit from one of the base gear setups, this way you don't have to m
 	 - Rune defender
  - Base changes to Rune scimitar
  - Task becomes
-	 - Adamant scimitar
+	 - Rune scimitar
 	 - Rune defender
 
 ## Default items/gear
