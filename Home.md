@@ -1,4 +1,7 @@
-Refer to the sidemenu for configuration.
+# Setup guide
+
+[Gear setup](https://github.com/PTYB/SlayerIssueTracker/wiki/Gear-setup)
+[Task sconfiguration](https://github.com/PTYB/SlayerIssueTracker/wiki/Task-Configuration
 
 # Useful links
 
