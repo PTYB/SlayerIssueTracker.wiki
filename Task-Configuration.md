@@ -16,9 +16,11 @@ Tasks all inherit from one of the base gear setups, this way you don't have to m
 Lets say I want to use ranged, so I setup the ranged gear set with some green dragonhide with maple shortbow. So I get a task with blue dragons and I need to use an antifire shield so I don't die, in this case I would configure the task to use a bone crossbow with an antifire shield. This way other tasks will still use the maple shortbow and blue dragons can be customized
 
 Base equipment
+
 ![image](https://github.com/PTYB/SlayerIssueTracker/assets/80309041/769d4436-404e-4b74-bc50-b87f8ab8a350)
 
 Blue dragons
+
 ![image](https://github.com/PTYB/SlayerIssueTracker/assets/80309041/b5c7180d-84ea-4ea9-80fa-3b92333b33d2)
 
 
