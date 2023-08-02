@@ -25,9 +25,11 @@ Blue dragons
 Now lets say I have achieved 50 ranged now and I can now wear blue d'hide. Instead of modifying it everywhere I can just change it in the base and unless I have specifically changed gears in the task all of them will now wear blue d'hide
 
 Base equipment
+
 ![image](https://github.com/PTYB/SlayerIssueTracker/assets/80309041/0ad81cf9-86f1-4ca5-97d3-b8b928cd8493)
 
 Blue dragons(No modifications)
+
 ![image](https://github.com/PTYB/SlayerIssueTracker/assets/80309041/50eb5ee5-fa0d-4817-a608-d5c5d302826c)
 
 ## Default items/gear
