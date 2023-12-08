@@ -17,8 +17,11 @@ Tasks are where you fine tune your setup for the task, you should have most of t
 * None: Nothing as per normal
 * Skip: Skip the task(Will stop when not enough points)
 * Store(TODO): Store the task and stop when unable to store more.
+
 **Bank:** Bank location where the script will attempt to bank.
+
 **House to bank:** When attempting to bank it will house teleport and use one of these methods to exit the house.
+
 **House to task:** When attempting to go to task from the bank/slayer master location it will house teleport and use one of these methods to exit the house.
 
 # Gear setup
