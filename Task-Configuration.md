@@ -1,6 +1,22 @@
 # Task configuration
 Tasks are where you fine tune your setup for the task, you should have most of the gear setup/logic setup in the one you inherit from.
 
+## Settings
+
+![image](https://github.com/PTYB/SlayerIssueTracker/assets/80309041/eda9fce1-8ed1-4fdc-ac8d-bb191ff5a6dc)
+
+**Antifire required:** When this is checked it will require antifire potions be used otherwise it will bank for more.
+**Safespot:** When enabled this will safespot npcs(Or only use regions which enable safespot). If it is disabled then it has not been setup, if it possible please send information such as location with tiles and a picture
+**Prayer:** This will make the setup use your prayer equivalent of the setup(Melee + prayer/Melee + ranged). It requires prayer and will bank when it needs prayer/prayer potions.
+**Bury bones:** This will bury bones/ashes as it goes.
+**Action:** Actions refers to things which will be done when it is given a task
+* None: Nothing as per normal
+* Skip: Skip the task(Will stop when not enough points)
+* Store(TODO): Store the task and stop when unable to store more.
+**Bank:** Bank location where the script will attempt to bank.
+**House to bank:** When attempting to bank it will house teleport and use one of these methods to exit the house.
+**House to task:** When attempting to go to task from the bank/slayer master location it will house teleport and use one of these methods to exit the house.
+
 # Gear setup
 
 Refer to [this](https://github.com/PTYB/SlayerIssueTracker/wiki/Gear-setup#gear-setups) for more information.
