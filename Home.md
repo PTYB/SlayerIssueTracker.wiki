@@ -8,6 +8,7 @@ Setup your configuration at the [Configuration website](http://45.79.80.90/) and
 
 * [Gear setup](https://github.com/PTYB/SlayerIssueTracker/wiki/Gear-setup)
 * [Task configuration](https://github.com/PTYB/SlayerIssueTracker/wiki/Task-Configuration)
+* [Video by Harmor](https://www.youtube.com/watch?v=MSvDImc9SSg)
 
 # Useful links
 
